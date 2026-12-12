@@ -1,0 +1,17 @@
+{
+  "$schema": "../icon.schema.json",
+  "contributors": [
+    "mittalyashu"
+  ],
+  "use-cases": [
+    "Indicating a key-related warning"
+  ],
+  "tags": [
+    "$extends:key",
+    "alert",
+    "warning"
+  ],
+  "categories": [
+    "$extends:key"
+  ]
+}
